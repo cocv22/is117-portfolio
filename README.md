@@ -1,4 +1,4 @@
-# IS117 Portfolio — Quantum Software Career Research and Plan
+# IS117 Portfolio — Research, Plan, and Build A/B
 
 A small, public documentation site combining quantum software career research with an [approved Portfolio Plan](plan.html). The research compares two original internship descriptions and connects employer findings to proposed portfolio features and planned checks.
 
@@ -43,3 +43,16 @@ For a source-to-feature example, see the section **“One source. One checkable 
 The [Never Say Never T-shirt website and research](https://github.com/cocv22/is117-brand-studio) is a distinct IS117 project. Its previous peer-review issues and research notes should not be confused with portfolio-specific review.
 
 **AI assistance:** ChatGPT helped organize research, draft the public page, and prepare website files. Employer-specific statements should be verified against the linked original postings.
+
+
+## Portfolio Build A/B — December 2026 (draft PR)
+
+- [Build A/B assignment record](build.html) — single link with both layouts, peer-test instructions, and pending results/choice.
+- [Layout A — recruiter-first](layout-a.html) — qualifications and résumé first.
+- [Layout B — project-first](layout-b.html) — projects and supporting evidence first; student preference before testing.
+- [Peer-test worksheet](peer-test-notes.md) — actual results, feedback, GitHub issue or PR, and final comparison to be filled after testing.
+- [Résumé PDF](Cesar_Carrillo_Resume.pdf).
+
+Both pages use the same copy, projects, professional links, assets, and visual theme, differing in content order. Includes Quantum Simulator, Personal Finance Tracker, Little Grove, the individual Never Say Never T-shirt case study and the separate Group Business research. This build is AI-assisted and reviewed by the student. The original Research and Plan pages remain in place; only a Build A/B navigation link was added to each.
+
+**Still pending:** Student approval and merge, GitHub Pages verification, classmate testing without coaching, documented feedback and retry, and final layout selection with evidence. The student's career reflection remains private in Canvas.
