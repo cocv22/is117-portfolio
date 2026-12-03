@@ -45,14 +45,14 @@ The [Never Say Never T-shirt website and research](https://github.com/cocv22/is1
 **AI assistance:** ChatGPT helped organize research, draft the public page, and prepare website files. Employer-specific statements should be verified against the linked original postings.
 
 
-## Portfolio Build A/B — December 2026 (published; informal feedback recorded)
+## Portfolio Build A/B — December 2026 (published; independent test recorded)
 
-- [Build A/B assignment record](build.html) — direct submission link with both layouts, honest informal peer feedback, the Layout B selection and pending independent task test.
+- [Build A/B assignment record](build.html) — direct submission link with both layouts, informal peer feedback, the reported independent navigation results (A 5/5 and B 5/5), and Layout B selection.
 - [Layout A — recruiter-first](layout-a.html) — qualifications and résumé first.
 - [Layout B — project-first](layout-b.html) — projects and supporting evidence first; selected design after both versions were informally reviewed.
-- [Peer-review record](peer-test-notes.md) — informal feedback received, link-check limitations, selected design and outstanding independent navigation tasks.
+- [Peer-review record](peer-test-notes.md) — initial informal feedback, the five-task results in both layouts, and the final rationale.
 - [Résumé PDF](Cesar_Carrillo_Resume.pdf).
 
 Both pages use the same copy, projects, professional links, assets, and visual theme, differing in content order. Includes Quantum Simulator, Personal Finance Tracker, Little Grove, the individual Never Say Never T-shirt case study and the separate Group Business research. This build is AI-assisted and reviewed by the student. The original Research and Plan pages remain in place; only a Build A/B navigation link was added to each.
 
-**Status:** Approved PR #5 was merged into `main` and the student confirmed the public A/B layouts and résumé loaded. A classmate informally viewed both, praised the neat/readable presentation and preferred Layout B; that version is the selected design. GitHub and other links were checked collaboratively, not discovered independently. **Still pending:** A genuine uncoached task-by-task comparison for both versions, if required for full assignment completion. The career reflection remains private in Canvas.
+**Status:** Approved PR #5 was merged into `main` and the student confirmed the public A/B layouts and résumé loaded. A classmate informally viewed both, praised the neat/readable presentation and preferred Layout B; that version is the selected design. GitHub and other links were checked collaboratively, not discovered independently. **Navigation test completed (student-reported):** A classmate later found all five assigned items independently in each layout (A: 5/5, B: 5/5); no additional reviewer comments or timing data were recorded. The earlier collaborative link check remains distinct from this subsequent independent task test. The career reflection remains private in Canvas.
