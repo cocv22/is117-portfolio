@@ -2,7 +2,7 @@
 
 A small, public documentation site combining quantum software career research with an [approved Portfolio Plan](plan.html). The research compares two original internship descriptions and connects employer findings to proposed portfolio features and planned checks.
 
-**Project status:** Research and portfolio direction only. The quantum experiment described on the site is a proposal, not a completed simulation. No private career reflection or student-specific eligibility assessment is published here.
+**Project status:** Historical Research and Plan checkpoints are preserved alongside two published Build A/B portfolio layouts. The quantum experiment proposed on the earlier research page is a proposal, not a completed simulation. No private career reflection or student-specific eligibility assessment is published here.
 
 ## Sources (checked November 11, 2026)
 
@@ -30,7 +30,7 @@ The [shared group business repository](https://github.com/cocv22/is117_group_bus
 
 After reviewing and merging the career-research pull request, open **Settings → Pages** for this repository. Under **Build and deployment**, select **Deploy from a branch**, choose **main** and **/(root)**, then save.
 
-The intended site address is [https://cocv22.github.io/is117-portfolio/](https://cocv22.github.io/is117-portfolio/). Verify that it actually opens after enabling Pages; this README does **not** claim it is live.
+The student verified the published portfolio site at [https://cocv22.github.io/is117-portfolio/](https://cocv22.github.io/is117-portfolio/) and the Build A/B pages. See [the Build A/B submission record](build.html).
 
 ## Peer review and evidence trail
 
@@ -45,14 +45,14 @@ The [Never Say Never T-shirt website and research](https://github.com/cocv22/is1
 **AI assistance:** ChatGPT helped organize research, draft the public page, and prepare website files. Employer-specific statements should be verified against the linked original postings.
 
 
-## Portfolio Build A/B — December 2026 (draft PR)
+## Portfolio Build A/B — December 2026 (published; informal feedback recorded)
 
-- [Build A/B assignment record](build.html) — single link with both layouts, peer-test instructions, and pending results/choice.
+- [Build A/B assignment record](build.html) — direct submission link with both layouts, honest informal peer feedback, the Layout B selection and pending independent task test.
 - [Layout A — recruiter-first](layout-a.html) — qualifications and résumé first.
-- [Layout B — project-first](layout-b.html) — projects and supporting evidence first; student preference before testing.
-- [Peer-test worksheet](peer-test-notes.md) — actual results, feedback, GitHub issue or PR, and final comparison to be filled after testing.
+- [Layout B — project-first](layout-b.html) — projects and supporting evidence first; selected design after both versions were informally reviewed.
+- [Peer-review record](peer-test-notes.md) — informal feedback received, link-check limitations, selected design and outstanding independent navigation tasks.
 - [Résumé PDF](Cesar_Carrillo_Resume.pdf).
 
 Both pages use the same copy, projects, professional links, assets, and visual theme, differing in content order. Includes Quantum Simulator, Personal Finance Tracker, Little Grove, the individual Never Say Never T-shirt case study and the separate Group Business research. This build is AI-assisted and reviewed by the student. The original Research and Plan pages remain in place; only a Build A/B navigation link was added to each.
 
-**Still pending:** Student approval and merge, GitHub Pages verification, classmate testing without coaching, documented feedback and retry, and final layout selection with evidence. The student's career reflection remains private in Canvas.
+**Status:** Approved PR #5 was merged into `main` and the student confirmed the public A/B layouts and résumé loaded. A classmate informally viewed both, praised the neat/readable presentation and preferred Layout B; that version is the selected design. GitHub and other links were checked collaboratively, not discovered independently. **Still pending:** A genuine uncoached task-by-task comparison for both versions, if required for full assignment completion. The career reflection remains private in Canvas.
