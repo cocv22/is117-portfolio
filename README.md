@@ -66,3 +66,12 @@ Both pages use the same copy, projects, professional links, assets, and visual t
 - **December 6 self-check:** student verified GitHub, LinkedIn, résumé, and layout links were working; target role/examples were not immediately obvious on the old live page. This is not attributed to the classmate.
 - The prior Build A/B test reported 5/5 tasks in both versions. A separate Review 4 peer walkthrough and after-change same-task retry are **pending** and must be recorded as real observations. The student selects and reviews any fix; no broader redesign is assumed.
 - Group Business remains research/planning in progress; update the same case study if the team completes more later. Keep the career reflection in private Canvas.
+
+
+### Review 4 correction — current Group Business is FairLoad (December 6, 2026)
+
+The group repository now documents **FairLoad**, a proposed student-team workload balancing service, rather than the original shared apparel research, which is archived. Research, a concept page, two alternative workflows and a provisional Review 2 plan exist. A working balancing model, saved demo and teammate testing/approval are **not** documented as complete.
+
+The current Review 4 reviewer found the white T-shirt case study but **could not find the Group Business research** under the T-shirt card. This is a newly reported peer difficulty, unlike the earlier 5/5 Build A/B task results. In draft PR #9, **FairLoad is made a separate case study in both layouts**, with direct links to its concept and plan; the individual T-shirt links go directly to its storefront/source. The T-shirt project remains primarily student-directed individual work, with one or two classmate quality-of-life checks reported by the student.
+
+A new post-change reviewer retry is still **pending** and will be recorded only after it happens.
