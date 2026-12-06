@@ -115,3 +115,10 @@ The student subsequently selected story-first Build B for the final presentation
 - **Live selected portfolio:** [Layout B](layout-b.html) — project-first. [Layout A](layout-a.html) remains for comparison.
 - **Why:** the article presents the target Undergraduate Quantum Software Intern role, a concrete historical Infleqtion posting task involving Python/testing/documentation, actual project links, personal and AI contributions, the earlier 5/5 A/B navigation checks and the reported FairLoad case-study discoverability issue/peer retry. It distinguishes observed task results from incomplete external-click testing and unfinished group work.
 - The personal career reflection remains private in Canvas. The [Review 4 Improve submission page](improve.html) remains a separate checkpoint and is not replaced by this final article.
+
+
+## Group Business Final — personal FairLoad portfolio article (December 2026)
+
+- Draft direct project link for the individual Group Business final: [`fairload.html`](fairload.html), intended URL `https://cocv22.github.io/is117-portfolio/fairload.html` **after review, merge and deployment**.
+- Documents the student-contributed research/plan, two proposed approaches, real reported Section 4 peer feedback and clarity retry ([issue #9](https://github.com/cocv22/is117_group_business/issues/9)), and the accepted fairness/due-date clarification ([PR #12](https://github.com/cocv22/is117_group_business/pull/12)).
+- **Strict status:** FairLoad has no functional balancing engine or tested saved-plan workflow yet. The subsequent scope-clarification retry is pending, and assigned team work remains proposed. The case study must be updated with actual individual contribution and end-to-end checks when features are built. Do not submit the concept page as though it were a working product.

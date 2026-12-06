@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b10">
+<meta name="description" content="FairLoad student workload planning case study: audience, student contribution, research, two proposed journeys, actual peer feedback and changes, current limits, and source links.">
+<title>FairLoad — Group Business Case Study | IS117</title>
+<link rel="stylesheet" href="portfolio-build.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to FairLoad case study</a>
+<header class="header"><div class="container header-inner">
+<a class="brand" href="layout-b.html"><span class="brand-symbol">CC.</span><span>Cesar Carrillo <small>STUDENT DEVELOPER · NJIT</small></span></a>
+<nav class="nav" aria-label="FairLoad article navigation">
+<a href="#problem">Problem</a><a href="#plan">Plan</a><a href="#feedback">Review</a><a href="#demo">Demo</a><a href="layout-b.html">Portfolio ↗</a>
+</nav></div></header>
+<main id="main">
+<section class="hero"><div class="container">
+<p class="kicker">IS117 · Group Business · Portfolio project article · December 2026</p>
+<h1>FairLoad: share unfinished work more fairly.</h1>
+<div class="hero-split"><div>
+<p class="hero-body">FairLoad is a proposed tool for student project teams to understand uneven workload assignments and agree on a manageable redistribution of <strong>unfinished tasks</strong>. My current published result is a researched concept and a two-approach implementation plan, <strong>not a finished balancing application</strong>.</p>
+<div class="actions">
+<a class="button" href="https://cocv22.github.io/is117_group_business/">Open current concept website ↗</a>
+<a class="button secondary" href="https://cocv22.github.io/is117_group_business/plan.html#plan">Read the working plan ↗</a>
+<a class="button secondary" href="https://github.com/cocv22/is117_group_business">View group repository ↗</a>
+</div></div>
+<aside class="side-note"><p class="kicker">Current implementation boundary</p><strong>Concept + research + plan</strong>
+<p>Two draft directions and five user stories are documented. Interactive workload balancing, saved-plan behavior and complete team/customer testing remain unimplemented.</p></aside>
+</div></div></section>
+
+<section class="section" id="problem"><div class="container">
+<div class="section-head"><div><p class="kicker">01 · Audience and need</p><h2>Equal task counts are not always fair workloads.</h2></div>
+<p>A small student team may have unfinished work unevenly distributed even if each teammate received a similar number of tasks.</p></div>
+<div class="evidence-grid">
+<div class="evidence-card"><h3>Who would use it?</h3><p>A student coordinating a project with roughly two to five members. The reader would enter member availability and estimated effort for unfinished tasks, review a possible new allocation and approve a demo plan.</p><p><strong>Intended result:</strong> a clear list of who would own which unfinished tasks and a comparison of estimated effort relative to available time. No real teammate is reassigned without agreement.</p></div>
+<div class="evidence-card"><h3>What I proposed</h3><p>I proposed pivoting the shared Group Business research toward FairLoad and helped organize the problem, source-based comparison, simplified user stories and two alternative approaches with AI assistance. I reviewed feedback, accepted clarifications about fairness and deferred due-date assignment to keep the initial project achievable.</p><p><strong>Contribution boundary:</strong> the shared work split and teammates' implementation commitments are still proposed; I am not claiming I wrote or tested a completed workload engine.</p></div>
+</div>
+<div class="final-process" role="group" aria-label="Hypothetical workload example: 8 hours and 2 hours, to five hours each when capacity is equal">
+<div class="final-process-card"><span class="final-process-kicker">Illustrative starting tasks</span><strong>8h / 2h</strong><p>Two members with equal available capacity, but different estimated unfinished task hours.</p></div>
+<span class="final-process-arrow" aria-hidden="true">→</span>
+<div class="final-process-card"><span class="final-process-kicker">Possible team-approved result</span><strong>5h / 5h</strong><p>A balanced example <em>only</em> when available capacity and transferable tasks support it.</p></div>
+</div>
+<p class="final-caption">This is a hypothetical plan illustration, not output produced by a functional balancing algorithm. For unequal availability, fair allocations may have different total hours.</p>
+</div></section>
+
+<section class="section" id="plan"><div class="container">
+<div class="section-head"><div><p class="kicker">02 · Research and solution choices</p><h2>Two ways to finish the same customer task.</h2></div>
+<p>The plans share the same fictional task data and success definition; how the user chooses a revised allocation differs.</p></div>
+<div class="evidence-grid">
+<div class="evidence-card"><h3>Version A — manual workload board</h3><p>The coordinator compares estimated task hours and teammate availability, then explicitly chooses which unfinished task to assign to which member. This prioritizes transparency and direct control.</p><p><strong>Status:</strong> planned interface; not yet built as an interactive workflow.</p></div>
+<div class="evidence-card"><h3>Version B — guided suggestion</h3><p>The coordinator reviews a rule-based proposal, can approve, edit or reject it, and would save an accepted demo plan. The intended suggestion considers available capacity, task complexity and transferability instead of forcing identical hours.</p><p><strong>Status:</strong> planned interface; no working suggestion engine or save/reload test is claimed.</p></div>
+</div>
+<p class="final-small-note">The research record compares existing workload-management ideas with proposed FairLoad features; it does not establish that FairLoad is already a market-tested business. The first-version plan focuses on estimated hours, ownership and availability. <strong>Due-date assignment is deferred.</strong> <a href="https://cocv22.github.io/is117_group_business/research.html">Read the original-source research ↗</a> · <a href="https://cocv22.github.io/is117_group_business/plan.html#plan">Read all five user stories ↗</a>.</p>
+</div></section>
+
+<section class="section" id="feedback"><div class="container">
+<div class="section-head"><div><p class="kicker">03 · Real feedback and changes</p><h2>Make the plan understandable before automating it.</h2></div><p>The feedback is reported from a real peer and documented in the group's GitHub issue; the observed result is about understanding the plan, not using a finished application.</p></div>
+<div class="evidence-grid">
+<div class="evidence-card"><h3>Feedback 1 — too much technical language</h3>
+<p>The reviewer described Section 4 of the Plan as too technical. We accepted the feedback and rewrote that section in everyday language while moving implementation specifics into an optional expandable explanation.</p>
+<p><strong>Specific retry:</strong> the same reviewer later reported the revised section was easier to understand. That does not prove the full planned workflow works.</p>
+<p><a href="https://github.com/cocv22/is117_group_business/issues/9#issuecomment-7462904647">Original feedback ↗</a> · <a href="https://github.com/cocv22/is117_group_business/pull/11">Change in PR #11 ↗</a> · <a href="https://github.com/cocv22/is117_group_business/issues/9#issuecomment-7462979774">Reported reviewer retry ↗</a></p>
+</div>
+<div class="evidence-card"><h3>Feedback 2 — clarity about fairness and deadlines</h3>
+<p>In a reported explain-back of the customer task, the reviewer expected equal workload hours and assigned due dates. I approved a narrower version-one scope: fairness relative to available hours, and due-date assignment deferred to a potential later version. These clarifications were merged into the plan.</p>
+<p><strong>Remaining check:</strong> the same reviewer has not yet been recorded confirming understanding of both new clarifications. Group peer issue #9 remains open; this is a documentation improvement, not evidence of a functional retest.</p>
+<p><a href="https://github.com/cocv22/is117_group_business/issues/9#issuecomment-7463167372">Peer explain-back ↗</a> · <a href="https://github.com/cocv22/is117_group_business/pull/12">Clarification PR #12 ↗</a> · <a href="https://github.com/cocv22/is117_group_business/issues/9#issuecomment-7463223457">Accepted decision and limits ↗</a></p>
+</div>
+</div>
+<p class="final-small-note"><strong>AI assistance:</strong> helped draft and revise documentation and planned website details. My role was directing the FairLoad idea, reviewing the feedback, accepting/defering changes and checking source evidence. Future implementation and team contributions will be credited when actually completed and verified.</p>
+</div></section>
+
+<section class="section" id="demo"><div class="container">
+<div class="section-head"><div><p class="kicker">04 · Presentation and next checks</p><h2>Show the concept. State the unfinished work.</h2></div><p>This is the presentable research-and-plan evidence, not yet the completed end-to-end customer workflow required for a full functional demonstration.</p></div>
+<ol class="final-steps">
+<li><strong>Start with the problem:</strong> use the illustrative 8h/2h example above. Explain that fair work is relative to actual available time.</li>
+<li><strong>Open the published concept:</strong> <a href="https://cocv22.github.io/is117_group_business/">FairLoad homepage</a>; demonstrate the existing explanatory sections and distinguish them from interactive balancing.</li>
+<li><strong>Compare the planned paths:</strong> <a href="https://cocv22.github.io/is117_group_business/plan.html#approaches">Manual A vs guided B</a>, then show the <a href="https://cocv22.github.io/is117_group_business/plan.html#stories">five proposed acceptance stories</a>.</li>
+<li><strong>Show a real revision:</strong> <a href="https://github.com/cocv22/is117_group_business/issues/9">peer issue #9</a> and <a href="https://github.com/cocv22/is117_group_business/pull/11">PR #11</a>; explain the reported clarity retry and <a href="https://github.com/cocv22/is117_group_business/pull/12">scope clarification</a>.</li>
+<li><strong>Open the source:</strong> <a href="https://github.com/cocv22/is117_group_business">shared GitHub repository</a>. State which HTML/CSS research-and-plan pages exist, and which JavaScript features and tests are still planned.</li>
+</ol>
+<div class="evidence-card final-outcome"><h3>Result, lesson, next step</h3>
+<p><strong>Result:</strong> a published FairLoad concept, evidence-based research and a structured plan with five user stories. <strong>Lesson:</strong> technical detail and unclear definitions can prevent a reader understanding the customer outcome; the peer's feedback led to clearer prose and realistic first-version boundaries.</p>
+<p><strong>Next:</strong> the group should implement at least one coherent customer task, check it on phone and keyboard, test save/reload if offered, record the remaining peer retry, and update this article with each person's actual contribution. Until those checks occur, FairLoad is not presented as a finished balancing product.</p></div>
+<div class="actions"><a class="button" href="https://cocv22.github.io/is117_group_business/">Open current FairLoad concept ↗</a><a class="button secondary" href="https://github.com/cocv22/is117_group_business">See source code ↗</a><a class="button secondary" href="layout-b.html#group-research">Return to portfolio case study ↗</a></div>
+<p class="final-caption">Personal Group Business project article. For the final Website URL assignment, submit this page only after it has been reviewed, merged and deployed; the group implementation and team contribution information must be kept current.</p>
+</div></section>
+</main>
+<footer class="footer"><div class="container footer-inner"><div><strong>FairLoad · IS117 Group Business</strong><p>Individual contribution record to a shared research and plan · December 2026</p></div><div><a href="layout-b.html">Portfolio ↗</a><a href="portfolio-final.html">Portfolio final ↗</a><a href="never-say-never.html">T-shirt case ↗</a></div></div></footer>
+</body></html>
