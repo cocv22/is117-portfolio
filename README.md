@@ -40,7 +40,7 @@ For a source-to-feature example, see the section **“One source. One checkable 
 
 ## Related project (separate repository)
 
-The current [Never Say Never — Ink & Resolve storefront (selected Build A)](https://cocv22.github.io/is117-brand-studio/build-a.html) is a distinct IS117 individual project. [Build B](https://cocv22.github.io/is117-brand-studio/build-b.html) remains live as the story-first alternative, and the [T-shirt Build A/B and Improve record](https://cocv22.github.io/is117-brand-studio/build-ab.html) explains the decisions and checks. Its implementation is in [cocv22/is117-brand-studio](https://github.com/cocv22/is117-brand-studio). Its previous peer-review issues and research notes should not be confused with portfolio-specific review.
+The current [Never Say Never — Ink & Resolve storefront (selected Build B)](https://cocv22.github.io/is117-brand-studio/build-b.html) is a distinct IS117 individual project. [Build A](https://cocv22.github.io/is117-brand-studio/build-a.html) remains live as the product-first alternative, and the [T-shirt Build A/B and Improve record](https://cocv22.github.io/is117-brand-studio/build-ab.html) explains the decisions and checks. Its implementation is in [cocv22/is117-brand-studio](https://github.com/cocv22/is117-brand-studio). Its previous peer-review issues and research notes should not be confused with portfolio-specific review. See the dedicated [Never Say Never final case study](never-say-never.html).
 
 **AI assistance:** ChatGPT helped organize research, draft the public page, and prepare website files. Employer-specific statements should be verified against the linked original postings.
 
@@ -87,7 +87,7 @@ The student reported that the teammate **can now find all required business mode
 The student confirmed **all required Review 4 checks are visible** in the updated portfolio. This is a student-reported visibility check, separately documented in [issue #8](https://github.com/cocv22/is117-portfolio/issues/8#issuecomment-7459875174). It follows the specific peer retry success locating both business cases. It is **not** a claim that the classmate independently clicked every external destination, or that mobile rendering was tested. These are separate technical validations.
 
 
-### T-shirt portfolio link refresh — December 6, 2026
+### Earlier T-shirt portfolio link refresh — December 6, 2026 (selection superseded below)
 
 Portfolio Layout A, selected Layout B and [Review 4 Improve](improve.html) now link **directly to the current Never Say Never Ink & Resolve [Build A](https://cocv22.github.io/is117-brand-studio/build-a.html)** instead of the older project-root storefront. [Build B](https://cocv22.github.io/is117-brand-studio/build-b.html) and the [A/B and Improve record](https://cocv22.github.io/is117-brand-studio/build-ab.html) remain accessible, and the case study links to the actual [build.js implementation](https://github.com/cocv22/is117-brand-studio/blob/main/public/build.js). The approved Build A is the product-first presentation (not a proven commercial A/B winner). The classroom demo offers FIGHT/DREAM/FLY, color/finish/size/quantity options, front/back mockups, and fictional browser-saved orders; no payments or real fulfillment. The portfolio's earlier SVG thumbnail is explicitly labeled as earlier source artwork rather than the current live store photo.
 
@@ -103,3 +103,7 @@ The Never Say Never card in both layout variants now uses an exact copy of the [
 - **Student final checks:** all required Review 4 evidence visibly present; selected Layout B and the new Build A-matching FIGHT shirt display accepted; the phone layout **looks crisp** (student visual inspection).
 - **Technical verification:** GitHub Pages deployment succeeded for merged PR #12; local relative links/fragment anchors passed a source consistency audit with no missing targets, and README/resume plus the original FairLoad plan and Never Say Never Build A files exist. Public Pages URLs could not be opened independently by the assistant's browsing source; no claim that every external site was clicked by the classmate.
 - **Feedback closure:** [issue #8](https://github.com/cocv22/is117-portfolio/issues/8#issuecomment-7460205900) records the observed problem, fix, retry and final QA evidence. The direct Improve URL is **https://cocv22.github.io/is117-portfolio/improve.html**. Full personal career reflection must remain private in Canvas.
+
+### Final T-shirt selection — December 6, 2026
+
+The student subsequently selected story-first Build B for the final presentation. The dedicated [Never Say Never article](never-say-never.html) and both portfolio layouts link to [Build B](https://cocv22.github.io/is117-brand-studio/build-b.html), with Build A retained for comparison. The article documents the student's manual checkout, order persistence and mobile image checks, the 33 browser tests reported for the mobile correction, and the outstanding independent classmate shopping retry. The shared front-shirt mockup remains unchanged. No SQLite extension is included in the published storefront.
