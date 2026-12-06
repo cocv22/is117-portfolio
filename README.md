@@ -58,9 +58,9 @@ Both pages use the same copy, projects, professional links, assets, and visual t
 **Status:** Approved PR #5 was merged into `main` and the student confirmed the public A/B layouts and résumé loaded. A classmate informally viewed both, praised the neat/readable presentation and preferred Layout B; that version is the selected design. GitHub and other links were checked collaboratively, not discovered independently. **Navigation test completed (student-reported):** A classmate later found all five assigned items independently in each layout (A: 5/5, B: 5/5); no additional reviewer comments or timing data were recorded. The earlier collaborative link check remains distinct from this subsequent independent task test. The career reflection remains private in Canvas.
 
 
-## Review 4 — Improve (December 2026; peer retest pending)
+## Review 4 — Improve (December 2026; case-study retry passed, mobile checked)
 
-- [Review 4 Improve submission record](improve.html) — direct submission page once changes are reviewed, merged and deployed; also linked from [Build A/B](build.html).
+- [Review 4 Improve submission record](improve.html) — live direct submission page (https://cocv22.github.io/is117-portfolio/improve.html); also linked from [Build A/B](build.html).
 - [Issue #8: site audit and reviewer task](https://github.com/cocv22/is117-portfolio/issues/8) — no claim of an earlier reviewer failure.
 - Changes proposed: a compact **Role & Evidence** guide on both layouts with the target **Undergraduate Quantum Software Intern** role, a dated link to earlier QuEra/Infleqtion career research as historical role examples (not current opening claims), two case-study anchors, three IS117 repository links, résumé, GitHub/LinkedIn; correction of obsolete Build A/B status notices.
 - **December 6 self-check:** student verified GitHub, LinkedIn, résumé, and layout links were working; target role/examples were not immediately obvious on the old live page. This is not attributed to the classmate.
@@ -95,3 +95,11 @@ Portfolio Layout A, selected Layout B and [Review 4 Improve](improve.html) now l
 ### T-shirt image match — selected Build A front (December 6, 2026)
 
 The Never Say Never card in both layout variants now uses an exact copy of the [Build A front flat-lay photo](https://github.com/cocv22/is117-brand-studio/blob/main/public/assets/ink-resolve-flatlay.webp) at [`portfolio-assets/ink-resolve-build-a-front.webp`](portfolio-assets/ink-resolve-build-a-front.webp), with the source site's default FIGHT / 闘 front chest emblem positioned and styled using corresponding scoped CSS. The photo is a project concept mockup, not a manufactured shirt. The portfolio keeps Build A and B links plus the previous original art file as historical project evidence.
+
+
+### Review 4 final close-out — December 6, 2026
+
+- **Peer before/after:** teammate originally found Never Say Never but missed the Group Business evidence; after FairLoad was separated, the student reports the teammate can now find the required business case studies. No unreported timed results or complete external-link peer transcript is asserted.
+- **Student final checks:** all required Review 4 evidence visibly present; selected Layout B and the new Build A-matching FIGHT shirt display accepted; the phone layout **looks crisp** (student visual inspection).
+- **Technical verification:** GitHub Pages deployment succeeded for merged PR #12; local relative links/fragment anchors passed a source consistency audit with no missing targets, and README/resume plus the original FairLoad plan and Never Say Never Build A files exist. Public Pages URLs could not be opened independently by the assistant's browsing source; no claim that every external site was clicked by the classmate.
+- **Feedback closure:** [issue #8](https://github.com/cocv22/is117-portfolio/issues/8#issuecomment-7460205900) records the observed problem, fix, retry and final QA evidence. The direct Improve URL is **https://cocv22.github.io/is117-portfolio/improve.html**. Full personal career reflection must remain private in Canvas.
