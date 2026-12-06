@@ -145,3 +145,21 @@ details p{font-size:.86rem;margin:13px 0 0}
 .fairload-sample strong{display:block;font-size:clamp(1.1rem,2.3vw,1.65rem);letter-spacing:-.05em;color:#f5f9ff;white-space:nowrap}
 .fairload-sample>span{font-size:1.5rem;color:#9ebde5}.fairload-diagram p{font:.72rem/1.55 ui-monospace,Consolas,monospace;color:#adc7d6;margin:18px 0 0}
 @media(max-width:670px){.fairload-diagram{padding:16px 12px}.fairload-sample strong{font-size:1.15rem}}
+
+/* Current Never Say Never Build A preview: source photo and front FIGHT insignia.
+   Both image and ink coordinates match the source storefront's public/build.js
+   and public/build.css as reviewed December 6, 2026. */
+.portfolio-shirt-scene{position:relative;isolation:isolate;overflow:hidden;container-type:inline-size;width:100%;aspect-ratio:3/2;background:#1c1a1a}
+.portfolio-shirt-scene>img{display:block;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;filter:none;transform:none}
+.portfolio-shirt-print{--print-color:#f4f0e8;position:absolute;z-index:1;top:27%;left:60%;width:8%;display:flex;align-items:center;flex-direction:column;gap:0;opacity:.89;mix-blend-mode:multiply;transform:translateX(-50%) rotate(-.8deg) skewX(-.4deg);filter:blur(.12px);pointer-events:none;user-select:none}
+.portfolio-shirt-ring{position:relative;display:grid;place-items:center;width:100%;aspect-ratio:1;border-radius:49% 51% 50% 48%;background:#292529;box-shadow:0 0 0 1px rgb(35 31 33 / 58%);transform:rotate(1.2deg)}
+.portfolio-shirt-ring::before{position:absolute;inset:-3%;border:2px solid rgb(39 34 36 / 73%);border-radius:50%;clip-path:polygon(13% 0,85% 2%,99% 17%,98% 58%,89% 73%,100% 92%,82% 100%,16% 97%,4% 86%,7% 65%,1% 47%,7% 15%);content:""}
+.portfolio-shirt-ring::after{position:absolute;inset:2%;border-radius:50%;background:repeating-linear-gradient(129deg,transparent 0 5px,rgb(242 239 234 / 13%) 5.5px 6.5px,transparent 7px 14px);opacity:.27;mix-blend-mode:screen;content:"";pointer-events:none}
+.portfolio-shirt-kanji{position:relative;z-index:1;color:var(--print-color);font-family:"Yu Mincho","Noto Serif CJK JP","Hiragino Mincho ProN",serif;font-size:4.7cqw;font-weight:700;line-height:1;transform:scale(.92,1.02)}
+/* Match Build A's mobile artifact-reduction rules. */
+@media(max-width:540px){
+ .portfolio-shirt-print{width:10%;opacity:1;mix-blend-mode:normal;transform:translateX(-50%);filter:none}
+ .portfolio-shirt-ring{transform:none}
+ .portfolio-shirt-ring::before,.portfolio-shirt-ring::after{content:none}
+ .portfolio-shirt-kanji{font-size:6cqw;filter:none;text-shadow:none;transform:none}
+}
