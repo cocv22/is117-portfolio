@@ -40,7 +40,7 @@ For a source-to-feature example, see the section **“One source. One checkable 
 
 ## Related project (separate repository)
 
-The [Never Say Never T-shirt website and research](https://github.com/cocv22/is117-brand-studio) is a distinct IS117 project. Its previous peer-review issues and research notes should not be confused with portfolio-specific review.
+The current [Never Say Never — Ink & Resolve storefront (selected Build A)](https://cocv22.github.io/is117-brand-studio/build-a.html) is a distinct IS117 individual project. [Build B](https://cocv22.github.io/is117-brand-studio/build-b.html) remains live as the story-first alternative, and the [T-shirt Build A/B and Improve record](https://cocv22.github.io/is117-brand-studio/build-ab.html) explains the decisions and checks. Its implementation is in [cocv22/is117-brand-studio](https://github.com/cocv22/is117-brand-studio). Its previous peer-review issues and research notes should not be confused with portfolio-specific review.
 
 **AI assistance:** ChatGPT helped organize research, draft the public page, and prepare website files. Employer-specific statements should be verified against the linked original postings.
 
@@ -85,3 +85,8 @@ The student reported that the teammate **can now find all required business mode
 ### Final portfolio visibility confirmation — December 6, 2026
 
 The student confirmed **all required Review 4 checks are visible** in the updated portfolio. This is a student-reported visibility check, separately documented in [issue #8](https://github.com/cocv22/is117-portfolio/issues/8#issuecomment-7459875174). It follows the specific peer retry success locating both business cases. It is **not** a claim that the classmate independently clicked every external destination, or that mobile rendering was tested. These are separate technical validations.
+
+
+### T-shirt portfolio link refresh — December 6, 2026
+
+Portfolio Layout A, selected Layout B and [Review 4 Improve](improve.html) now link **directly to the current Never Say Never Ink & Resolve [Build A](https://cocv22.github.io/is117-brand-studio/build-a.html)** instead of the older project-root storefront. [Build B](https://cocv22.github.io/is117-brand-studio/build-b.html) and the [A/B and Improve record](https://cocv22.github.io/is117-brand-studio/build-ab.html) remain accessible, and the case study links to the actual [build.js implementation](https://github.com/cocv22/is117-brand-studio/blob/main/public/build.js). The approved Build A is the product-first presentation (not a proven commercial A/B winner). The classroom demo offers FIGHT/DREAM/FLY, color/finish/size/quantity options, front/back mockups, and fictional browser-saved orders; no payments or real fulfillment. The portfolio's earlier SVG thumbnail is explicitly labeled as earlier source artwork rather than the current live store photo.
