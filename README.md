@@ -80,3 +80,8 @@ A new post-change reviewer retry is still **pending** and will be recorded only 
 ### Review 4 after-change retry — December 6, 2026
 
 The student reported that the teammate **can now find all required business models/projects** after the portfolio separated the individual Never Say Never case study from the FairLoad group case study in PR #9. The earlier peer observation was that the teammate could see the T-shirt but missed Group Business. The specific discoverability fix therefore **passed its reported retry**, documented in [issue #8](https://github.com/cocv22/is117-portfolio/issues/8#issuecomment-7459724783). No timings or full task-by-task transcript were reported. Checks for role, individual versus AI contributions, résumé, both professional profiles, all three deep GitHub links, and phone rendering remain distinct and are not marked complete solely from this report.
+
+
+### Final portfolio visibility confirmation — December 6, 2026
+
+The student confirmed **all required Review 4 checks are visible** in the updated portfolio. This is a student-reported visibility check, separately documented in [issue #8](https://github.com/cocv22/is117-portfolio/issues/8#issuecomment-7459875174). It follows the specific peer retry success locating both business cases. It is **not** a claim that the classmate independently clicked every external destination, or that mobile rendering was tested. These are separate technical validations.
