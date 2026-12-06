@@ -90,3 +90,8 @@ The student confirmed **all required Review 4 checks are visible** in the update
 ### T-shirt portfolio link refresh — December 6, 2026
 
 Portfolio Layout A, selected Layout B and [Review 4 Improve](improve.html) now link **directly to the current Never Say Never Ink & Resolve [Build A](https://cocv22.github.io/is117-brand-studio/build-a.html)** instead of the older project-root storefront. [Build B](https://cocv22.github.io/is117-brand-studio/build-b.html) and the [A/B and Improve record](https://cocv22.github.io/is117-brand-studio/build-ab.html) remain accessible, and the case study links to the actual [build.js implementation](https://github.com/cocv22/is117-brand-studio/blob/main/public/build.js). The approved Build A is the product-first presentation (not a proven commercial A/B winner). The classroom demo offers FIGHT/DREAM/FLY, color/finish/size/quantity options, front/back mockups, and fictional browser-saved orders; no payments or real fulfillment. The portfolio's earlier SVG thumbnail is explicitly labeled as earlier source artwork rather than the current live store photo.
+
+
+### T-shirt image match — selected Build A front (December 6, 2026)
+
+The Never Say Never card in both layout variants now uses an exact copy of the [Build A front flat-lay photo](https://github.com/cocv22/is117-brand-studio/blob/main/public/assets/ink-resolve-flatlay.webp) at [`portfolio-assets/ink-resolve-build-a-front.webp`](portfolio-assets/ink-resolve-build-a-front.webp), with the source site's default FIGHT / 闘 front chest emblem positioned and styled using corresponding scoped CSS. The photo is a project concept mockup, not a manufactured shirt. The portfolio keeps Build A and B links plus the previous original art file as historical project evidence.
