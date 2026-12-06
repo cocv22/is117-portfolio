@@ -120,3 +120,18 @@ details p{font-size:.86rem;margin:13px 0 0}
 .hero h1{max-width:880px;margin-bottom:27px}
 .hero .hero-body{font-size:clamp(1.25rem,1.7vw,1.48rem);line-height:1.52;max-width:770px;margin-bottom:29px;color:#e5edf7}
 @media(max-width:670px){.hero h1{margin-bottom:23px}.hero .hero-body{font-size:1.19rem;line-height:1.52}}
+
+/* Improve: a compact evidence directory, consistent in both layouts. */
+.role-evidence{padding:26px 0;background:#0d1623;border-block:1px solid #2b3c52}
+.role-evidence-grid{display:grid;grid-template-columns:minmax(230px,.85fr) minmax(0,1.5fr);gap:35px}
+.role-evidence h2{font-size:clamp(1.3rem,2.3vw,1.85rem);letter-spacing:-.04em;margin:0 0 14px}
+.role-evidence .kicker{margin-bottom:6px}
+.role-meta{color:#b9c8d9;font-size:.86rem;line-height:1.6;margin:0 0 9px}
+.role-meta strong{color:#eef4ff}
+.evidence-smallhead{color:#9bbdf0;font-size:.7rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin:0 0 9px}
+.evidence-links{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.evidence-links a{display:inline-block;padding:8px 10px;background:#172539;color:#dceaff;border:1px solid #425a7b;border-radius:6px;text-decoration:none;font-size:.79rem;font-weight:650;line-height:1.4}
+.evidence-links a:hover,.evidence-links a:focus-visible{background:#243d5c;color:#fff;border-color:#8cadde}
+#shirt-case,#group-research{scroll-margin-top:110px}
+@media(max-width:900px){.role-evidence-grid{grid-template-columns:1fr;gap:13px}}
+@media(max-width:670px){.role-evidence{padding:21px 0}.evidence-links a{font-size:.76rem}.role-evidence h2{font-size:1.4rem}}
