@@ -62,6 +62,7 @@ Both pages use the same copy, projects, professional links, assets, and visual t
 
 - [Review 4 Improve submission record](improve.html) — direct submission page once changes are reviewed, merged and deployed; also linked from [Build A/B](build.html).
 - [Issue #8: site audit and reviewer task](https://github.com/cocv22/is117-portfolio/issues/8) — no claim of an earlier reviewer failure.
-- Changes proposed: a compact **Role & Evidence** guide on both layouts with the target quantum-software internship goal, two case-study anchors, three IS117 repository links, résumé, GitHub/LinkedIn; correction of obsolete Build A/B status notices.
+- Changes proposed: a compact **Role & Evidence** guide on both layouts with the target **Undergraduate Quantum Software Intern** role, a dated link to earlier QuEra/Infleqtion career research as historical role examples (not current opening claims), two case-study anchors, three IS117 repository links, résumé, GitHub/LinkedIn; correction of obsolete Build A/B status notices.
+- **December 6 self-check:** student verified GitHub, LinkedIn, résumé, and layout links were working; target role/examples were not immediately obvious on the old live page. This is not attributed to the classmate.
 - The prior Build A/B test reported 5/5 tasks in both versions. A separate Review 4 peer walkthrough and after-change same-task retry are **pending** and must be recorded as real observations. The student selects and reviews any fix; no broader redesign is assumed.
 - Group Business remains research/planning in progress; update the same case study if the team completes more later. Keep the career reflection in private Canvas.
