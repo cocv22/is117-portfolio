@@ -58,9 +58,9 @@ Both pages use the same copy, projects, professional links, assets, and visual t
 **Status:** Approved PR #5 was merged into `main` and the student confirmed the public A/B layouts and résumé loaded. A classmate informally viewed both, praised the neat/readable presentation and preferred Layout B; that version is the selected design. GitHub and other links were checked collaboratively, not discovered independently. **Navigation test completed (student-reported):** A classmate later found all five assigned items independently in each layout (A: 5/5, B: 5/5); no additional reviewer comments or timing data were recorded. The earlier collaborative link check remains distinct from this subsequent independent task test. The career reflection remains private in Canvas.
 
 
-## Review 4 — Improve (December 2026; student review / peer retest pending)
+## Review 4 — Improve (December 2026; peer retest pending)
 
-- [Review 4 Improve submission record](improve.html) — direct link to submit after approved merge; also linked from [Build A/B](build.html).
+- [Review 4 Improve submission record](improve.html) — direct submission page once changes are reviewed, merged and deployed; also linked from [Build A/B](build.html).
 - [Issue #8: site audit and reviewer task](https://github.com/cocv22/is117-portfolio/issues/8) — no claim of an earlier reviewer failure.
 - Changes proposed: a compact **Role & Evidence** guide on both layouts with the target quantum-software internship goal, two case-study anchors, three IS117 repository links, résumé, GitHub/LinkedIn; correction of obsolete Build A/B status notices.
 - The prior Build A/B test reported 5/5 tasks in both versions. A separate Review 4 peer walkthrough and after-change same-task retry are **pending** and must be recorded as real observations. The student selects and reviews any fix; no broader redesign is assumed.
