@@ -163,3 +163,19 @@ details p{font-size:.86rem;margin:13px 0 0}
  .portfolio-shirt-ring::before,.portfolio-shirt-ring::after{content:none}
  .portfolio-shirt-kanji{font-size:6cqw;filter:none;text-shadow:none;transform:none}
 }
+
+/* IS117 final portfolio article: compact, accessible before/after evidence and demo plan. */
+.final-process{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:1.25rem;align-items:center;margin:1.5rem 0 .6rem}
+.final-process-card{border:1px solid #415573;border-radius:12px;padding:1.4rem;background:linear-gradient(145deg,#172337,#0f1724)}
+.final-process-card strong{display:block;font-size:1.3rem;line-height:1.25;margin:.45rem 0 .5rem}
+.final-process-card p{color:var(--muted);font-size:.92rem;margin:0}
+.final-process-kicker{font:700 .72rem/1.35 ui-monospace,Consolas,monospace;text-transform:uppercase;letter-spacing:.06em;color:#acd0ff}
+.final-process-arrow{font-size:1.8rem;color:#acd0ff}
+.final-caption{font-size:.8rem;color:var(--sub);margin-top:.75rem}
+.final-small-note{margin:1.5rem 0 0;border-left:3px solid #6d96d3;padding:.7rem 0 .7rem 1.1rem;color:var(--muted)}
+.final-steps{list-style:none;padding:0;counter-reset:demo;display:grid;gap:.85rem;margin:0 0 1.6rem}
+.final-steps li{counter-increment:demo;position:relative;padding:1rem 1.1rem 1rem 3.65rem;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--muted)}
+.final-steps li::before{content:counter(demo);position:absolute;left:1.1rem;top:1.1rem;display:grid;place-items:center;width:1.65rem;height:1.65rem;border:1px solid #5f83b8;border-radius:50%;font:.8rem/1 ui-monospace,Consolas,monospace;color:#fff}
+.final-steps strong{color:#fff}
+.final-outcome{border-color:#516e96}
+@media(max-width:680px){.final-process{grid-template-columns:1fr;gap:.5rem}.final-process-arrow{text-align:center;transform:rotate(90deg)}.final-process-card{padding:1.1rem}.final-steps li{padding:1rem 1rem 1rem 3.1rem}.final-steps li::before{left:.85rem}}

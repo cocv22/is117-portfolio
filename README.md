@@ -107,3 +107,11 @@ The Never Say Never card in both layout variants now uses an exact copy of the [
 ### Final T-shirt selection — December 6, 2026
 
 The student subsequently selected story-first Build B for the final presentation. The dedicated [Never Say Never article](never-say-never.html) and both portfolio layouts link to [Build B](https://cocv22.github.io/is117-brand-studio/build-b.html), with Build A retained for comparison. The article documents the student's manual checkout, order persistence and mobile image checks, the 33 browser tests reported for the mobile correction, and the [confirmed independent classmate shopping test](https://github.com/cocv22/is117-brand-studio/issues/17#issuecomment-7463081886), and the [reported repeat after the Order History improvements](https://github.com/cocv22/is117-brand-studio/issues/17#issuecomment-7463102471). Specific hesitation and comparative results remain unreported. The shared front-shirt mockup remains unchanged. No SQLite extension is included in the published storefront.
+
+
+## Portfolio Final Product — December 10, 2026
+
+- **Direct final-project article / Canvas Website URL:** [`portfolio-final.html`](portfolio-final.html) → https://cocv22.github.io/is117-portfolio/portfolio-final.html (publish after review/merge).
+- **Live selected portfolio:** [Layout B](layout-b.html) — project-first. [Layout A](layout-a.html) remains for comparison.
+- **Why:** the article presents the target Undergraduate Quantum Software Intern role, a concrete historical Infleqtion posting task involving Python/testing/documentation, actual project links, personal and AI contributions, the earlier 5/5 A/B navigation checks and the reported FairLoad case-study discoverability issue/peer retry. It distinguishes observed task results from incomplete external-click testing and unfinished group work.
+- The personal career reflection remains private in Canvas. The [Review 4 Improve submission page](improve.html) remains a separate checkpoint and is not replaced by this final article.
