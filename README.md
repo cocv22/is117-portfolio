@@ -75,3 +75,8 @@ The group repository now documents **FairLoad**, a proposed student-team workloa
 The current Review 4 reviewer found the white T-shirt case study but **could not find the Group Business research** under the T-shirt card. This is a newly reported peer difficulty, unlike the earlier 5/5 Build A/B task results. In draft PR #9, **FairLoad is made a separate case study in both layouts**, with direct links to its concept and plan; the individual T-shirt links go directly to its storefront/source. The T-shirt project remains primarily student-directed individual work, with one or two classmate quality-of-life checks reported by the student.
 
 A new post-change reviewer retry is still **pending** and will be recorded only after it happens.
+
+
+### Review 4 after-change retry — December 6, 2026
+
+The student reported that the teammate **can now find all required business models/projects** after the portfolio separated the individual Never Say Never case study from the FairLoad group case study in PR #9. The earlier peer observation was that the teammate could see the T-shirt but missed Group Business. The specific discoverability fix therefore **passed its reported retry**, documented in [issue #8](https://github.com/cocv22/is117-portfolio/issues/8#issuecomment-7459724783). No timings or full task-by-task transcript were reported. Checks for role, individual versus AI contributions, résumé, both professional profiles, all three deep GitHub links, and phone rendering remain distinct and are not marked complete solely from this report.
