@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080b10">
+  <meta name="description" content="Never Say Never: an individual IS117 storefront case study, design decisions, implementation and testing.">
+  <title>Never Say Never — Cesar Carrillo | IS117 Case Study</title>
+  <link rel="stylesheet" href="portfolio-build.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="layout-b.html"><span class="brand-symbol">CC.</span><span>Cesar Carrillo <small>STUDENT DEVELOPER · NJIT</small></span></a>
+      <nav class="nav" aria-label="Project navigation">
+        <a href="layout-b.html#projects">Portfolio projects</a>
+        <a href="#decisions">Design</a>
+        <a href="#testing">Testing</a>
+        <a href="#demo">Demo</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <p class="kicker">IS117 · Individual project · December 2026</p>
+        <h1>Never Say Never.</h1>
+        <div class="hero-split">
+          <div>
+            <p class="hero-body">As long as you live, you have a chance. An encouragement-focused storefront built around three principles: Fight, Dream and Fly.</p>
+            <div class="actions">
+              <a class="button" href="https://cocv22.github.io/is117-brand-studio/build-b.html">Open Build B ↗</a>
+              <a class="button secondary" href="https://github.com/cocv22/is117-brand-studio">Source code ↗</a>
+            </div>
+          </div>
+          <aside class="side-note"><p class="kicker">Final choice</p><strong>Build B · Story-first</strong><p>HTML, CSS, JavaScript and browser localStorage. Fictional checkout only.</p></aside>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="decisions">
+      <div class="container">
+        <div class="section-head"><div><p class="kicker">01 · Purpose and design</p><h2>Three symbols. One resolve.</h2></div><p>The goal is to connect the brand's message to a simple, customizable shopping experience.</p></div>
+        <article class="project feature">
+          <div class="project-image image-shirt">
+            <div class="portfolio-shirt-scene" data-view="front">
+              <img src="portfolio-assets/ink-resolve-build-a-front.webp" alt="Shared storefront white T-shirt flat-lay with FIGHT chest emblem" width="560" height="373">
+              <div class="portfolio-shirt-print" aria-hidden="true"><span class="portfolio-shirt-ring"><span class="portfolio-shirt-kanji" lang="ja">闘</span></span></div>
+            </div>
+            <span class="project-img-caption">Shared A/B FIGHT front · digital concept mockup</span>
+          </div>
+          <div class="project-copy">
+            <h3>Purpose and audience</h3>
+            <p>The brand is intended for people facing setbacks and ambitious individuals who want their clothing to express determination. My objective was to make the message clear while keeping customization and simulated checkout easy to use.</p>
+            <h3>Why Build B?</h3>
+            <p>I compared product-first Build A and story-first Build B. I selected Build B for the final presentation because it gives the motivational identity greater prominence while retaining the same shopping functionality. This is a design preference, not a measured A/B performance result.</p>
+            <p>The visual direction uses a dark background, white typography, navy accents, customizable kanji and a crimson NSN monogram.</p>
+            <div class="project-links"><a href="https://cocv22.github.io/is117-brand-studio/research.html">Research ↗</a><a href="https://cocv22.github.io/is117-brand-studio/build-a.html">Compare Build A ↗</a><a href="https://cocv22.github.io/is117-brand-studio/build-ab.html">A/B record ↗</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><div><p class="kicker">02 · Contribution and implementation</p><h2>From concept to checkout.</h2></div><p>Student-directed individual work with AI-assisted implementation.</p></div>
+        <div class="evidence-grid">
+          <div class="evidence-card"><h3>My contribution</h3><p>I developed the brand concept, intended audience, design choices, customization options and final visual direction. I directed revisions, selected the final version and personally tested the website.</p><p>AI assisted with code, digital product mockups, debugging, automated tests and documentation.</p></div>
+          <div class="evidence-card"><h3>How it works</h3><p>Both builds share HTML, CSS and JavaScript shopping functionality. The interface updates the design, ink, finish, front/back view, size and quantity. JavaScript validates input and calculates a $28-per-shirt total.</p><p>Browser localStorage preserves fictional order references and totals on the same browser after reload. GitHub Pages serves static files; there is no live database, real payment, account or fulfillment.</p><p><a href="https://github.com/cocv22/is117-brand-studio/blob/main/public/build.js">Read the JavaScript implementation ↗</a></p></div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="testing">
+      <div class="container">
+        <div class="section-head"><div><p class="kicker">03 · Feedback and verification</p><h2>What changed.</h2></div><p>Documented improvements, self-tests and evidence limitations.</p></div>
+        <div class="evidence-grid">
+          <div class="evidence-card"><h3>Feedback and improvements</h3><p>A classmate reported a generally smooth visual impression. Code review identified an opportunity to make saved orders easier to find. Both variants gained Order history navigation and a View saved order shortcut; decorative numbering was removed and the NSN monogram added.</p><p><a href="https://github.com/cocv22/is117-brand-studio/issues/11">Peer feedback #11 ↗</a> · <a href="https://github.com/cocv22/is117-brand-studio/pull/18">Order history and branding PR #18 ↗</a></p></div>
+          <div class="evidence-card"><h3>Testing and correction</h3><p>I verified two DREAM shirts, gold matte, size M, for $56.00, with the same reference and total after reload. I also checked mobile functionality, navigation and branding. A blurry mobile print and unintended pink artifact were addressed by simplifying mobile print styling; I confirmed the updated image worked fine.</p><p>The mobile correction passed 33 automated Chromium browser tests. Independent classmate shopping and retry evidence remains pending; my manual checks are not peer tests.</p><p><a href="https://github.com/cocv22/is117-brand-studio/issues/17">Quality checks #17 ↗</a> · <a href="https://github.com/cocv22/is117-brand-studio/pull/19">Mobile correction PR #19 ↗</a></p></div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="demo">
+      <div class="container">
+        <p class="kicker">04 · Live demonstration</p>
+        <h2>One complete customer task.</h2>
+        <div class="evidence-card">
+          <p>Open Build B, select DREAM with gold matte ink, size M and quantity two, add to bag and verify $56.00. Place a fake order, note the reference, reload, and open Order history to confirm the same reference and total.</p>
+          <div class="actions"><a class="button" href="https://cocv22.github.io/is117-brand-studio/build-b.html">Launch storefront ↗</a><a class="button secondary" href="https://cocv22.github.io/is117-brand-studio/build-ab.html#improve">Review 4 evidence ↗</a><a class="button secondary" href="https://github.com/cocv22/is117-brand-studio">Repository ↗</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><div><strong>Never Say Never · IS117</strong><p>Individual project · classroom demonstration</p></div><a href="layout-b.html#shirt-case">Back to portfolio ↗</a></div></footer>
+</body>
+</html>
