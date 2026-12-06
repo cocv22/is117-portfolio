@@ -56,3 +56,22 @@ The [Never Say Never T-shirt website and research](https://github.com/cocv22/is1
 Both pages use the same copy, projects, professional links, assets, and visual theme, differing in content order. Includes Quantum Simulator, Personal Finance Tracker, Little Grove, the individual Never Say Never T-shirt case study and the separate Group Business research. This build is AI-assisted and reviewed by the student. The original Research and Plan pages remain in place; only a Build A/B navigation link was added to each.
 
 **Status:** Approved PR #5 was merged into `main` and the student confirmed the public A/B layouts and résumé loaded. A classmate informally viewed both, praised the neat/readable presentation and preferred Layout B; that version is the selected design. GitHub and other links were checked collaboratively, not discovered independently. **Navigation test completed (student-reported):** A classmate later found all five assigned items independently in each layout (A: 5/5, B: 5/5); no additional reviewer comments or timing data were recorded. The earlier collaborative link check remains distinct from this subsequent independent task test. The career reflection remains private in Canvas.
+
+
+## Review 4 — Improve (December 2026; peer retest pending)
+
+- [Review 4 Improve submission record](improve.html) — direct submission page once changes are reviewed, merged and deployed; also linked from [Build A/B](build.html).
+- [Issue #8: site audit and reviewer task](https://github.com/cocv22/is117-portfolio/issues/8) — no claim of an earlier reviewer failure.
+- Changes proposed: a compact **Role & Evidence** guide on both layouts with the target **Undergraduate Quantum Software Intern** role, a dated link to earlier QuEra/Infleqtion career research as historical role examples (not current opening claims), two case-study anchors, three IS117 repository links, résumé, GitHub/LinkedIn; correction of obsolete Build A/B status notices.
+- **December 6 self-check:** student verified GitHub, LinkedIn, résumé, and layout links were working; target role/examples were not immediately obvious on the old live page. This is not attributed to the classmate.
+- The prior Build A/B test reported 5/5 tasks in both versions. A separate Review 4 peer walkthrough and after-change same-task retry are **pending** and must be recorded as real observations. The student selects and reviews any fix; no broader redesign is assumed.
+- Group Business remains research/planning in progress; update the same case study if the team completes more later. Keep the career reflection in private Canvas.
+
+
+### Review 4 correction — current Group Business is FairLoad (December 6, 2026)
+
+The group repository now documents **FairLoad**, a proposed student-team workload balancing service, rather than the original shared apparel research, which is archived. Research, a concept page, two alternative workflows and a provisional Review 2 plan exist. A working balancing model, saved demo and teammate testing/approval are **not** documented as complete.
+
+The current Review 4 reviewer found the white T-shirt case study but **could not find the Group Business research** under the T-shirt card. This is a newly reported peer difficulty, unlike the earlier 5/5 Build A/B task results. In draft PR #9, **FairLoad is made a separate case study in both layouts**, with direct links to its concept and plan; the individual T-shirt links go directly to its storefront/source. The T-shirt project remains primarily student-directed individual work, with one or two classmate quality-of-life checks reported by the student.
+
+A new post-change reviewer retry is still **pending** and will be recorded only after it happens.
