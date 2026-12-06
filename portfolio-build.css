@@ -135,3 +135,13 @@ details p{font-size:.86rem;margin:13px 0 0}
 #shirt-case,#group-research{scroll-margin-top:110px}
 @media(max-width:900px){.role-evidence-grid{grid-template-columns:1fr;gap:13px}}
 @media(max-width:670px){.role-evidence{padding:21px 0}.evidence-links a{font-size:.76rem}.role-evidence h2{font-size:1.4rem}}
+
+/* Separate FairLoad group case study, explicitly illustrative concept. */
+.image-fairload{background:radial-gradient(circle at 25% 20%,#1e4857,#152e3b 55%,#101b28);padding:25px;border-bottom:1px solid #39596f}
+.fairload-diagram{width:100%;max-width:490px;background:#122531;border:1px solid #58788c;border-radius:9px;padding:22px 17px 17px;box-shadow:0 15px 25px #0005}
+.fairload-kicker{font:.72rem ui-monospace,Consolas,monospace;letter-spacing:.11em;color:#a6cde4}
+.fairload-sample{display:flex;align-items:center;justify-content:space-between;gap:7px;margin-top:17px}
+.fairload-sample div{min-width:0}.fairload-sample small{display:block;font-size:.68rem;color:#bfd2dd}
+.fairload-sample strong{display:block;font-size:clamp(1.1rem,2.3vw,1.65rem);letter-spacing:-.05em;color:#f5f9ff;white-space:nowrap}
+.fairload-sample>span{font-size:1.5rem;color:#9ebde5}.fairload-diagram p{font:.72rem/1.55 ui-monospace,Consolas,monospace;color:#adc7d6;margin:18px 0 0}
+@media(max-width:670px){.fairload-diagram{padding:16px 12px}.fairload-sample strong{font-size:1.15rem}}
