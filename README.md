@@ -115,3 +115,19 @@ The student subsequently selected story-first Build B for the final presentation
 - **Live selected portfolio:** [Layout B](layout-b.html) — project-first. [Layout A](layout-a.html) remains for comparison.
 - **Why:** the article presents the target Undergraduate Quantum Software Intern role, a concrete historical Infleqtion posting task involving Python/testing/documentation, actual project links, personal and AI contributions, the earlier 5/5 A/B navigation checks and the reported FairLoad case-study discoverability issue/peer retry. It distinguishes observed task results from incomplete external-click testing and unfinished group work.
 - The personal career reflection remains private in Canvas. The [Review 4 Improve submission page](improve.html) remains a separate checkpoint and is not replaced by this final article.
+
+
+## Group Business Final — personal FairLoad portfolio article (December 2026)
+
+- Draft direct project link for the individual Group Business final: [`fairload.html`](fairload.html), intended URL `https://cocv22.github.io/is117-portfolio/fairload.html` **after review, merge and deployment**.
+- Documents the student-contributed research/plan, two proposed approaches, real reported Section 4 peer feedback and clarity retry ([issue #9](https://github.com/cocv22/is117_group_business/issues/9)), and the accepted fairness/due-date clarification ([PR #12](https://github.com/cocv22/is117_group_business/pull/12)).
+- **Current status (Dec 6 evening):** Both working group demos now support reassignment, Save Plan, same-browser reload and reset with fictional data. Version A is the selected launch; Version B is guided. Cesar built A with Codex assistance; Aswath developed B and Cesar coordinated integration. The outside reviewer completed the original A/B task, and specifically retried the slider control after feedback. The complete second uncoached post-fix task and latest dark-theme human checks are still pending. The article now reflects completed work without inventing those results.
+
+
+### Group project synchronization after Review 3/4 work — December 6, 2026 evening
+
+Updated the personal [FairLoad group business article](fairload.html), both layouts, final portfolio article, and historical Improve evidence against [group main at e8df0e44](https://github.com/cocv22/is117_group_business/commit/e8df0e44cd46bf5aeed73d9963a19c1f6cc71d17).
+
+- The selected [manual Version A](https://cocv22.github.io/is117_group_business/version-a.html) and [working guided Version B](https://cocv22.github.io/is117_group_business/version-b.html) share the fictional saved-plan task. [Build record](https://cocv22.github.io/is117_group_business/build.html#build) and [contributions issue #22](https://github.com/cocv22/is117_group_business/issues/22) distinguish Cesar's A work from Aswath's B work and from AI help.
+- The reviewer completed the original uncoached A/B save-reload task ([issue #18](https://github.com/cocv22/is117_group_business/issues/18)); [PR #25](https://github.com/cocv22/is117_group_business/pull/25) fixed tedious hour input. Subsequent peer retry confirms hour selection easier, not the entire uncoached workflow; full follow-up remains open in [issue #33](https://github.com/cocv22/is117_group_business/issues/33).
+- Near-black/navy styling in [group PR #35](https://github.com/cocv22/is117_group_business/pull/35) is a team-led design change and received 27/27 automated checks, not reported reviewer feedback or a completed human post-deployment theme test.
